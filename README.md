@@ -2,6 +2,8 @@
 
 **The platform for teams running many AI coding agents.**
 
+> **Start free:** `npm i -D lake-gate && npx lake-gate init --try --cap 10` · [Live demo](https://getlake.dev/lake-gate/app/?utm_source=github&utm_medium=readme&utm_campaign=gh-lake#/demo) · [Pricing](https://getlake.dev/pricing/?utm_source=github&utm_medium=readme&utm_campaign=gh-lake) · [Free waste report for your Claude Code usage](https://getlake.dev/waste-report/?utm_source=github&utm_medium=readme&utm_campaign=gh-lake)
+
 Lake is one product, for heads of engineering and the leads who run the team. **Gate** is plan approval: plans live in the PR, a teammate or a manager reviews in rounds, and the PR can't merge until that exact plan version is approved. **Meter** is cost control: a model and an estimated cost for every step, a run cap that stops and asks, and budget-owner approval above a limit you set. They are capabilities of Lake, not separate products.
 
 Merge blocking is how Gate enforces approval, not the point: the PR can't merge until the current version of the plan is approved.
